@@ -1,14 +1,29 @@
 {
-  "Premier League": [
-    "38",
-    "89"
-  ],
-  "Serie A": [
-    "38",
-    "84"
-  ],
-  "La Liga": [
-    "38",
-    "86"
+  "leagues": [
+    {
+      "strLeague": "Italian Serie A",
+      "intGiornate": "38",
+      "intDifficolta": "82"
+    },
+    {
+      "strLeague": "English Premier League",
+      "intGiornate": "38",
+      "intDifficolta": "86"
+    },
+    {
+      "strLeague": "Spanish La Liga",
+      "intGiornate": "38",
+      "intDifficolta": "83"
+    },
+    {
+      "strLeague": "German Bundesliga",
+      "intGiornate": "34",
+      "intDifficolta": "80"
+    },
+    {
+      "strLeague": "French Ligue 1",
+      "intGiornate": "34",
+      "intDifficolta": "78"
+    }
   ]
 }

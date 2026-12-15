@@ -1,13 +1,34 @@
 {
-    "Premier League": [
-        "Arsenal, Premier League, 89",
-        "Manchester City, Premier League, 93"
-    ],
-    "Serie A": [
-        "Inter, Serie A, 88",
-        "Juventus, Serie A, 85"
-    ],
-    "La Liga": [
-        "Real Madrid, La Liga, 94"
-    ]
+  "teams": [
+    {
+      "strTeam": "Inter",
+      "strLeague": "Italian Serie A",
+      "intStadiumCapacity": "75817"
+    },
+    {
+      "strTeam": "Juventus",
+      "strLeague": "Italian Serie A",
+      "intStadiumCapacity": "41507"
+    },
+    {
+      "strTeam": "Real Madrid",
+      "strLeague": "Spanish La Liga",
+      "intStadiumCapacity": "81044"
+    },
+    {
+      "strTeam": "Manchester City",
+      "strLeague": "English Premier League",
+      "intStadiumCapacity": "53400"
+    },
+    {
+      "strTeam": "Bayern Munich",
+      "strLeague": "German Bundesliga",
+      "intStadiumCapacity": "75024"
+    },
+    {
+      "strTeam": "Paris Saint-Germain",
+      "strLeague": "French Ligue 1",
+      "intStadiumCapacity": "47929"
+    }
+  ]
 }
